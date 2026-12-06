@@ -56,7 +56,7 @@ export function PreferencesSettings() {
 					<TimezoneSetting id={timezoneId} />
 				</List>
 				<p className="pt-2.5 text-[13px]/[18px] text-ink-3">
-					<Trans>Reactive Resume is translated by volunteers.</Trans>{" "}
+					<Trans>Career Resume is translated by volunteers.</Trans>{" "}
 					<a
 						href="https://crowdin.com/project/reactive-resume"
 						target="_blank"

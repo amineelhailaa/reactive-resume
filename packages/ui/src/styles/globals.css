@@ -19,40 +19,40 @@
 @custom-variant dark (&:is(.dark *));
 
 /*
- * Calm tokens (colour values unchanged from Desk & Paper). oklch is the source of truth; the hex values are sRGB approximations.
+ * Career Resume palette. Shared semantic tokens keep light and dark themes consistent.
  * The resume page (--paper) is white in both themes and never inverts.
  */
 :root {
 	color-scheme: light;
 
-	--bg: oklch(0.975 0.005 95); /* #F8F7F3 app desk */
-	--surface: oklch(0.995 0.002 95); /* #FEFDFC panels, cards */
-	--raised: oklch(1 0 0); /* #FFFFFF menus, dialogs, inputs */
-	--sunken: oklch(0.952 0.006 95); /* #F0EFEB wells, tracks, page canvas */
-	--line: oklch(0.9 0.006 95); /* #DFDEDA dividers */
-	--line-2: oklch(0.82 0.008 95); /* #C5C4BE decorative rules */
+	--bg: oklch(1 0 0); /*app desk */
+	--surface: oklch(0.985 0.005 250); /*panels, cards */
+	--raised: oklch(1 0 0); /*menus, dialogs, inputs */
+	--sunken: oklch(0.96 0.01 250); /*wells, tracks, page canvas */
+	--line: oklch(0.9 0.006 95); /*dividers */
+	--line-2: oklch(0.82 0.008 95); /*decorative rules */
 	--control-border: #888680;
-	--ink: oklch(0.22 0.01 95); /* #1C1B15 primary text */
-	--ink-2: oklch(0.42 0.01 95); /* #4F4D47 secondary text */
-	--ink-3: oklch(0.53 0.01 95); /* #6D6C65 meta, placeholder (minimum for text) */
-	--accent: oklch(0.5 0.1 150); /* #337344 primary action, selection, focus */
-	--accent-hover: oklch(0.44 0.1 150); /* #206133 */
-	--on-accent: oklch(0.99 0.01 150); /* #F7FEF8 */
-	--accent-soft: oklch(0.94 0.035 150); /* #DCF2DF selected background, proposals */
-	--accent-text: oklch(0.42 0.1 150); /* #195C2E */
-	--danger: oklch(0.53 0.17 27); /* #BA3630 */
+	--ink: oklch(0.22 0.01 95); /*primary text */
+	--ink-2: oklch(0.42 0.01 95); /*secondary text */
+	--ink-3: oklch(0.53 0.01 95); /*meta, placeholder (minimum for text) */
+	--accent: #0A66C2; /*primary action, selection, focus */
+	--accent-hover: #004182;
+	--on-accent: #FFFFFF;
+	--accent-soft: #E8F3FF; /*selected background, proposals */
+	--accent-text: #004182;
+	--danger: oklch(0.53 0.17 27);
 	--danger-fill: oklch(0.53 0.17 27); /* the permanent-delete button */
-	--danger-vivid: oklch(0.58 0.17 27); /* #CB473F hover fill on small remove controls */
-	--danger-soft: oklch(0.95 0.03 27); /* #FFE7E4 */
-	--danger-text: oklch(0.48 0.17 27); /* #A92321 */
-	--warn: oklch(0.72 0.14 80); /* #D29922 check issues, stale edits */
+	--danger-vivid: oklch(0.58 0.17 27); /*hover fill on small remove controls */
+	--danger-soft: oklch(0.95 0.03 27);
+	--danger-text: oklch(0.48 0.17 27);
+	--warn: oklch(0.72 0.14 80); /*check issues, stale edits */
 	--warn-mark: oklch(0.6 0.14 70); /* warning marks that must hold 3:1 on bg */
-	--warn-soft: oklch(0.95 0.045 85); /* #FCEDCD */
-	--warn-text: oklch(0.48 0.1 70); /* #81520A */
-	--warn-ink: oklch(0.22 0.03 80); /* #22190A text on a warn fill */
-	--info-soft: oklch(0.95 0.03 250); /* #E0F1FF neutral guidance, assistant question */
-	--info-text: oklch(0.46 0.11 250); /* #1D5B92 */
-	--info-vivid: oklch(0.55 0.13 250); /* #2A75BA hover fill on small edit controls */
+	--warn-soft: oklch(0.95 0.045 85);
+	--warn-text: oklch(0.48 0.1 70);
+	--warn-ink: oklch(0.22 0.03 80); /*text on a warn fill */
+	--info-soft: oklch(0.95 0.03 250); /*neutral guidance, assistant question */
+	--info-text: oklch(0.46 0.11 250);
+	--info-vivid: oklch(0.55 0.13 250); /*hover fill on small edit controls */
 	--hover: oklch(0.22 0.01 95 / 0.05);
 	--press: oklch(0.22 0.01 95 / 0.09);
 	--scrim: oklch(0.2 0.01 95 / 0.32);
@@ -65,12 +65,12 @@
 	--shadow-page: 0 1px 2px oklch(0.2 0.01 95 / 0.08), 0 12px 36px -12px oklch(0.2 0.01 95 / 0.25);
 
 	/* Application stages: shared lightness and chroma; only ever shown next to the stage name. */
-	--stage-saved: oklch(0.64 0.02 95); /* #908C7F */
-	--stage-applied: oklch(0.64 0.11 250); /* #5590CC */
-	--stage-screening: oklch(0.64 0.11 200); /* #00A0A6 */
-	--stage-interview: oklch(0.64 0.11 80); /* #AF8433 */
-	--stage-offer: oklch(0.64 0.11 150); /* #579F68 */
-	--stage-closed: oklch(0.64 0.11 27); /* #C67067 */
+	--stage-saved: oklch(0.64 0.02 95);
+	--stage-applied: oklch(0.64 0.11 250);
+	--stage-screening: oklch(0.64 0.11 200);
+	--stage-interview: oklch(0.64 0.11 80);
+	--stage-offer: oklch(0.64 0.11 150);
+	--stage-closed: oklch(0.64 0.11 27);
 
 	/* Motion: quick for hover and toggles, standard for menus and expand, emphasized for sheets and toasts. */
 	--d1: 120ms;
@@ -93,34 +93,34 @@
 .dark {
 	color-scheme: dark;
 
-	--bg: oklch(0.17 0.006 95); /* #100F0C */
-	--surface: oklch(0.2 0.006 95); /* #171613 */
-	--raised: oklch(0.235 0.007 95); /* #1F1E1A */
-	--sunken: oklch(0.145 0.006 95); /* #0B0A08 */
-	--line: oklch(0.29 0.007 95); /* #2C2B27 */
-	--line-2: oklch(0.4 0.008 95); /* #494843 */
+	--bg: #101827;
+	--surface: #182436;
+	--raised: #213149;
+	--sunken: #0C1421;
+	--line: oklch(0.29 0.007 95);
+	--line-2: oklch(0.4 0.008 95);
 	--control-border: #73726c;
-	--ink: oklch(0.95 0.005 95); /* #EFEEEB */
-	--ink-2: oklch(0.79 0.008 95); /* #BCBAB5 */
-	--ink-3: oklch(0.67 0.008 95); /* #979590 */
-	--accent: oklch(0.74 0.12 150); /* #6FC082 */
-	--accent-hover: oklch(0.8 0.12 150); /* #83D494 */
-	--on-accent: oklch(0.18 0.03 150); /* #07150A */
-	--accent-soft: oklch(0.3 0.05 150); /* #1A3520 */
-	--accent-text: oklch(0.82 0.11 150); /* #8FD89E */
-	--danger: oklch(0.62 0.17 27); /* #D9544B */
+	--ink: oklch(0.95 0.005 95);
+	--ink-2: oklch(0.79 0.008 95);
+	--ink-3: oklch(0.67 0.008 95);
+	--accent: #70B5F9;
+	--accent-hover: #9ACBFB;
+	--on-accent: #0C1421;
+	--accent-soft: #173B60;
+	--accent-text: #A8D5FF;
+	--danger: oklch(0.62 0.17 27);
 	--danger-fill: oklch(0.55 0.18 27);
-	--danger-vivid: oklch(0.6 0.17 27); /* #D24D45 */
-	--danger-soft: oklch(0.3 0.06 27); /* #47211D */
-	--danger-text: oklch(0.8 0.11 27); /* #FDA297 */
-	--warn: oklch(0.8 0.13 85); /* #E4B750 */
+	--danger-vivid: oklch(0.6 0.17 27);
+	--danger-soft: oklch(0.3 0.06 27);
+	--danger-text: oklch(0.8 0.11 27);
+	--warn: oklch(0.8 0.13 85);
 	--warn-mark: oklch(0.8 0.13 85);
-	--warn-soft: oklch(0.31 0.05 80); /* #3E2D10 */
-	--warn-text: oklch(0.86 0.1 85); /* #EFCC83 */
-	--warn-ink: oklch(0.22 0.03 80); /* #22190A text on a warn fill */
-	--info-soft: oklch(0.3 0.05 250); /* #192F46 */
-	--info-text: oklch(0.82 0.08 250); /* #9DC9F7 */
-	--info-vivid: oklch(0.6 0.13 250); /* #3A84CA */
+	--warn-soft: oklch(0.31 0.05 80);
+	--warn-text: oklch(0.86 0.1 85);
+	--warn-ink: oklch(0.22 0.03 80); /*text on a warn fill */
+	--info-soft: oklch(0.3 0.05 250);
+	--info-text: oklch(0.82 0.08 250);
+	--info-vivid: oklch(0.6 0.13 250);
 	--hover: oklch(1 0 0 / 0.06);
 	--press: oklch(1 0 0 / 0.1);
 	--scrim: oklch(0 0 0 / 0.5);
