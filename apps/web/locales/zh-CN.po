@@ -1824,8 +1824,8 @@ msgid "{stage} · not applied yet"
 msgstr "{stage} · 尚未投递"
 
 #: src/features/homepage/header.tsx
-msgid "{stars, plural, one {Star Reactive Resume on GitHub, # star} other {Star Reactive Resume on GitHub, # stars}}"
-msgstr "{stars, plural, other {在 GitHub 上为 Reactive Resume 加星，# 颗星}}"
+msgid "{stars, plural, one {Star Career Resume on GitHub, # star} other {Star Career Resume on GitHub, # stars}}"
+msgstr "{stars, plural, other {在 GitHub 上为 Career Resume 加星，# 颗星}}"
 
 #: src/features/documents/page-navigation.tsx
 msgid "{start}–{end} of {total}"
@@ -2129,8 +2129,8 @@ msgid "A accepts and R rejects the focused edit. ↑ and ↓ move between edits.
 msgstr "A 接受而 R 拒绝焦点编辑。 ↑ 和 ↓ 在编辑之间移动。"
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
-msgid "A backup of this letter. Imports back into Reactive Resume as a letter."
-msgstr "这封信的备份。作为信件导入回 Reactive Resume。"
+msgid "A backup of this letter. Imports back into Career Resume as a letter."
+msgstr "这封信的备份。作为信件导入回 Career Resume。"
 
 #: src/routes/builder/$resumeId/-components/design-panel.tsx
 msgid "A bullet"
@@ -2145,8 +2145,8 @@ msgid "A comfortable length, and it fits on one page."
 msgstr "长度舒适，适合一页纸。"
 
 #: src/features/resume/share/download-tab.tsx
-msgid "A complete backup. Imports back into Reactive Resume."
-msgstr "完整备份。可重新导入 Reactive Resume。"
+msgid "A complete backup. Imports back into Career Resume."
+msgstr "完整备份。可重新导入 Career Resume。"
 
 #: src/features/career/workspace/practise.tsx
 msgid "A connection bills speech separately and may use tokens on your account. Your browser's speech is free, but its maker may process the audio. The server keeps transcripts, never recordings."
@@ -2458,8 +2458,8 @@ msgid "About 90 seconds when spoken"
 msgstr "说出来大约 90 秒"
 
 #: src/features/settings/root.tsx
-msgid "About Reactive Resume"
-msgstr "关于 Reactive Resume"
+msgid "About Career Resume"
+msgstr "关于 Career Resume"
 
 #: src/features/applications/components/application-detail-sheet.tsx
 msgid "About the job"
@@ -3653,7 +3653,7 @@ msgstr "批准并创建材料包"
 msgid "Approve change"
 msgstr "批准更改"
 
-#. Email preview text. appName: Reactive Resume
+#. Email preview text. appName: Career Resume
 #: src/features/auth/email-text.ts
 msgid "Approve changing your {appName} email address"
 msgstr "批准更改您的 {appName} 邮箱地址"
@@ -5503,17 +5503,17 @@ msgstr "确认密码"
 msgid "Confirm the time, link and who you'll meet. Glance at the resume and letter you sent."
 msgstr "确认时间、链接和面试官。浏览一下您发送的简历和求职信。"
 
-#. Email sent to a new address to finish an email change. appName: Reactive Resume
+#. Email sent to a new address to finish an email change. appName: Career Resume
 #: src/features/auth/email-text.ts
 msgid "Confirm this address to finish changing your {appName} email. The link works for 1 hour."
 msgstr "确认此地址以完成您的 {appName} 邮箱更改。链接 1 小时内有效。"
 
-#. Verification email. appName: Reactive Resume
+#. Verification email. appName: Career Resume
 #: src/features/auth/email-text.ts
 msgid "Confirm this is your email address for {appName}. The link works for 1 hour."
 msgstr "确认这是您用于 {appName} 的邮箱地址。链接 1 小时内有效。"
 
-#. Email preview text. appName: Reactive Resume
+#. Email preview text. appName: Career Resume
 #: src/features/auth/email-text.ts
 msgid "Confirm your new {appName} email address"
 msgstr "确认您的新 {appName} 邮箱地址"
@@ -6325,8 +6325,8 @@ msgid "Couldn't propose these edits: {0}"
 msgstr "无法提出这些编辑：{0}"
 
 #: src/libs/error-message.ts
-msgid "Couldn't reach Reactive Resume. Check your internet connection, then try again."
-msgstr "无法连接 Reactive Resume。请检查您的网络连接，然后重试。"
+msgid "Couldn't reach Career Resume. Check your internet connection, then try again."
+msgstr "无法连接 Career Resume。请检查您的网络连接，然后重试。"
 
 #: src/features/documents/import/use-resume-import.ts
 msgid "Couldn't reach the AI provider. Try again in a moment."
@@ -8123,8 +8123,8 @@ msgid "Edit interview…"
 msgstr "编辑访谈..."
 
 #: src/features/ats-checker/checker.tsx
-msgid "Edit it in Reactive Resume"
-msgstr "在 Reactive Resume 中编辑"
+msgid "Edit it in Career Resume"
+msgstr "在 Career Resume 中编辑"
 
 #: src/components/input/chip-input.tsx
 msgid "Edit keyword"
@@ -8612,8 +8612,8 @@ msgid "Exactly the minimum"
 msgstr "正好是最低要求"
 
 #: src/features/homepage/sections.tsx
-msgid "Exchange resume feedback, ask questions, and help shape Reactive Resume with the community."
-msgstr "与社区交流简历反馈、提出问题，并一起打造 Reactive Resume。"
+msgid "Exchange resume feedback, ask questions, and help shape Career Resume with the community."
+msgstr "与社区交流简历反馈、提出问题，并一起打造 Career Resume。"
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -9213,8 +9213,8 @@ msgid "For portals and recruiters that ask for Word. Simpler layout."
 msgstr "适用于要求 Word 的招聘门户和招聘人员。布局更简单。"
 
 #: src/features/auth/email-text.ts
-msgid "For security, only use links from emails sent by Reactive Resume."
-msgstr "为了安全，请只使用 Reactive Resume 发送的邮件中的链接。"
+msgid "For security, only use links from emails sent by Career Resume."
+msgstr "为了安全，请只使用 Career Resume 发送的邮件中的链接。"
 
 #: src/features/career/workspace/debrief.tsx
 msgid "For the next round:"
@@ -9291,12 +9291,12 @@ msgid "Found for “{0}” · posting checked {1}"
 msgstr "通过“{0}”找到 · 职位公告检查于 {1}"
 
 #: src/libs/orpc/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and the sites being read."
-msgstr "找到的职位公告链接由 Reactive Resume 及被读取的网站读取。"
+msgid "Found posting links are read by Career Resume and the sites being read."
+msgstr "找到的职位公告链接由 Career Resume 及被读取的网站读取。"
 
 #: src/libs/orpc/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and, when needed, {reader} and the sites being read. The reader may charge."
-msgstr "找到的职位公告链接由 Reactive Resume 读取，必要时还会由 {reader} 及被读取的网站读取。阅读器可能会收费。"
+msgid "Found posting links are read by Career Resume and, when needed, {reader} and the sites being read. The reader may charge."
+msgstr "找到的职位公告链接由 Career Resume 读取，必要时还会由 {reader} 及被读取的网站读取。阅读器可能会收费。"
 
 #: src/features/applications/components/add-application-dialog.tsx
 msgid "Found the role and company on the page. Review the details before saving."
@@ -9575,8 +9575,8 @@ msgstr "转到仪表板"
 
 #: src/features/feedback/review-page.tsx
 #: src/features/resume/share/web-page-text.ts
-msgid "Go to Reactive Resume"
-msgstr "前往 Reactive Resume"
+msgid "Go to Career Resume"
+msgstr "前往 Career Resume"
 
 #: src/components/layout/error-screen.tsx
 #: src/components/layout/not-found-screen.tsx
@@ -9591,8 +9591,8 @@ msgstr "发布后将在 {0} 上线。"
 
 #: src/features/resume/share/download-menu.tsx
 #: src/features/resume/share/download-tab.tsx
-msgid "Good luck out there. Reactive Resume stays free because people chip in."
-msgstr "祝你好运。 Reactive Resume 保持免费，因为有人捐款。"
+msgid "Good luck out there. Career Resume stays free because people chip in."
+msgstr "祝你好运。 Career Resume 保持免费，因为有人捐款。"
 
 #. Authentication provider display name in account settings
 #. Brand name label for Google social sign-in button
@@ -10438,8 +10438,8 @@ msgid "Is equity part of the offer?"
 msgstr "录用条件中包含股权吗？"
 
 #: src/features/homepage/faq.tsx
-msgid "Is Reactive Resume really free?"
-msgstr "Reactive Resume真的免费吗？"
+msgid "Is Career Resume really free?"
+msgstr "Career Resume真的免费吗？"
 
 #: src/features/career/offers.tsx
 msgid "Is there a bonus, and what does it depend on?"
@@ -11414,12 +11414,12 @@ msgid "Link a fact to practice this story"
 msgstr "关联一项事实以练习此故事"
 
 #: src/features/applications/components/application-form-sheet.tsx
-msgid "Link a Reactive Resume (recommended)"
-msgstr "关联 Reactive Resume（推荐）"
+msgid "Link a Career Resume (recommended)"
+msgstr "关联 Career Resume（推荐）"
 
 #: src/features/applications/components/application-form-sheet.tsx
-msgid "Link a Reactive Resume to use a fit check against each requirement and tailoring."
-msgstr "关联一份 Reactive Resume 简历，即可针对每项要求进行匹配度检查并定制简历。"
+msgid "Link a Career Resume to use a fit check against each requirement and tailoring."
+msgstr "关联一份 Career Resume 简历，即可针对每项要求进行匹配度检查并定制简历。"
 
 #: src/features/resume/editor/write/basics-card.tsx
 #: src/features/resume/editor/write/rich-text-editor-field.tsx
@@ -11811,12 +11811,12 @@ msgid "Made {0} of {1} public. Letters have no public link, and locked documents
 msgstr "已将 {1} 个中的 {0} 个设为公开。求职信没有公开链接，已锁定的文档保持不变。"
 
 #: src/features/resume/share/web-page-text.ts
-msgid "Made with Reactive Resume"
-msgstr "使用 Reactive Resume 制作"
+msgid "Made with Career Resume"
+msgstr "使用 Career Resume 制作"
 
 #: src/features/resume/share/web-page-text.ts
-msgid "Made with Reactive Resume, free and open source"
-msgstr "使用Reactive Resume制作，免费开源"
+msgid "Made with Career Resume, free and open source"
+msgstr "使用Career Resume制作，免费开源"
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -13285,7 +13285,7 @@ msgstr "未找到工作经历部分。"
 msgid "No. {number} · {name}"
 msgstr "编号：{number}·{name}"
 
-#. Receipt line amount for something Reactive Resume doesn't have, e.g. ads.
+#. Receipt line amount for something Career Resume doesn't have, e.g. ads.
 #: src/features/assistant/tool-approvals.tsx
 #: src/features/homepage/sections.tsx
 msgid "none"
@@ -14745,8 +14745,8 @@ msgid "PDF, JSON and LinkedIn files import on this device without it."
 msgstr "PDF、JSON 和 LinkedIn 文件无需它即可在此设备上导入。"
 
 #: src/features/homepage/faq.tsx
-msgid "PDF, Word (DOCX), Markdown and JSON. The JSON export imports back into any Reactive Resume, including one you host yourself, so your data is never locked in."
-msgstr "PDF, Word （DOCX), Markdown 和 JSON。这 JSON 出口进口回到任何 Reactive Resume，包括您自己托管的数据，因此您的数据永远不会被锁定。"
+msgid "PDF, Word (DOCX), Markdown and JSON. The JSON export imports back into any Career Resume, including one you host yourself, so your data is never locked in."
+msgstr "PDF, Word （DOCX), Markdown 和 JSON。这 JSON 出口进口回到任何 Career Resume，包括您自己托管的数据，因此您的数据永远不会被锁定。"
 
 #: src/features/documents/documents-page.tsx
 #: src/features/documents/import/import-page.tsx
@@ -15682,16 +15682,16 @@ msgstr "Re: 高级产品设计师"
 
 #: src/features/settings/root.tsx
 #: src/routes/dashboard/settings/route.tsx
-msgid "Reactive Resume {__APP_VERSION__} · MIT"
-msgstr "Reactive Resume {__APP_VERSION__} · MIT"
+msgid "Career Resume {__APP_VERSION__} · MIT"
+msgstr "Career Resume {__APP_VERSION__} · MIT"
 
 #: src/features/homepage/sections.tsx
-msgid "Reactive Resume is open source under the MIT License. Amruth Pillai and a community of contributors keep it running, and donations pay for hosting and development. There’s no paid tier."
-msgstr "Reactive Resume 基于 MIT 许可证开源。Amruth Pillai 和贡献者社区维护着它的运转，捐赠用于支付托管和开发费用。没有付费版本。"
+msgid "Career Resume is open source under the MIT License. Amruth Pillai and a community of contributors keep it running, and donations pay for hosting and development. There’s no paid tier."
+msgstr "Career Resume 基于 MIT 许可证开源。Amruth Pillai 和贡献者社区维护着它的运转，捐赠用于支付托管和开发费用。没有付费版本。"
 
 #: src/features/settings/preferences.tsx
-msgid "Reactive Resume is translated by volunteers."
-msgstr "Reactive Resume 由志愿者翻译。"
+msgid "Career Resume is translated by volunteers."
+msgstr "Career Resume 由志愿者翻译。"
 
 #: src/features/applications/components/add-application-dialog.tsx
 #: src/features/applications/components/application-detail-sheet.tsx
@@ -16620,7 +16620,7 @@ msgstr "重置密码"
 msgid "Reset width"
 msgstr "重置宽度"
 
-#. Email preview text. appName: Reactive Resume
+#. Email preview text. appName: Career Resume
 #: src/features/auth/email-text.ts
 msgid "Reset your {appName} password"
 msgstr "重置您的 {appName} 密码"
@@ -18466,8 +18466,8 @@ msgid "Show"
 msgstr "展开"
 
 #: src/features/resume/share/share-panel.tsx
-msgid "Show “Made with Reactive Resume”"
-msgstr "显示“使用 Reactive Resume 制作”"
+msgid "Show “Made with Career Resume”"
+msgstr "显示“使用 Career Resume 制作”"
 
 #. placeholder {0}: i18n.number(Math.min(remaining, COLUMN_PAGE_SIZE))
 #: src/features/applications/components/board.tsx
@@ -18957,7 +18957,7 @@ msgstr "有些文字被旋转了。"
 msgid "Some uploaded files were skipped. Check upload-manifest.json in the archive."
 msgstr "部分上传的文件已跳过。请查看压缩包中的 upload-manifest.json。"
 
-#. Email change approval. appName: Reactive Resume; previousEmail and newEmail are email addresses
+#. Email change approval. appName: Career Resume; previousEmail and newEmail are email addresses
 #: src/features/auth/email-text.ts
 msgid "Someone asked to change your {appName} email from {previousEmail} to {newEmail}."
 msgstr "有人请求将您的 {appName} 邮箱从 {previousEmail} 更改为 {newEmail}。"
@@ -19151,8 +19151,8 @@ msgid "Standard section headings"
 msgstr "标准章节标题"
 
 #: src/features/homepage/header.tsx
-msgid "Star Reactive Resume on GitHub"
-msgstr "GitHub 上的明星 Reactive Resume"
+msgid "Star Career Resume on GitHub"
+msgstr "GitHub 上的明星 Career Resume"
 
 #: src/features/homepage/sections.tsx
 msgid "Stars on GitHub"
@@ -20813,8 +20813,8 @@ msgid "This file isn't a readable image. Choose a PNG, JPEG, WebP or GIF photo."
 msgstr "此文件不是可读取的图片。请选择 PNG、JPEG、WebP 或 GIF 照片。"
 
 #: src/features/documents/import/use-resume-import.ts
-msgid "This file type can't be imported. Use a PDF, Word, Reactive Resume or JSON Resume file, or a LinkedIn export (.zip)."
-msgstr "无法导入此文件类型。使用 PDF、Word、Reactive Resume 或 JSON Resume 文件，或 LinkedIn 导出 (.zip)。"
+msgid "This file type can't be imported. Use a PDF, Word, Career Resume or JSON Resume file, or a LinkedIn export (.zip)."
+msgstr "无法导入此文件类型。使用 PDF、Word、Career Resume 或 JSON Resume 文件，或 LinkedIn 导出 (.zip)。"
 
 #: src/features/ats-checker/messages.ts
 msgid "This file uses a lot of different fonts."
@@ -20845,8 +20845,8 @@ msgid "This is not a common resume page size."
 msgstr "这不是简历常用的页面尺寸。"
 
 #: src/features/documents/import/use-resume-import.ts
-msgid "This JSON isn't a Reactive Resume or JSON Resume file."
-msgstr "此 JSON 不是 Reactive Resume 或 JSON Resume 文件。"
+msgid "This JSON isn't a Career Resume or JSON Resume file."
+msgstr "此 JSON 不是 Career Resume 或 JSON Resume 文件。"
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "This letter and “{resumeName}” as two PDFs, named to match."
@@ -21344,8 +21344,8 @@ msgid "Track a job you're applying to and link the resume you sent."
 msgstr "跟踪你正在申请的职位并关联已发送的简历。"
 
 #: src/features/applications/components/insights-view.tsx
-msgid "Tracked using Reactive Resume"
-msgstr "使用 Reactive Resume 跟踪"
+msgid "Tracked using Career Resume"
+msgstr "使用 Career Resume 跟踪"
 
 #: src/features/homepage/sections.tsx
 msgid "Tracking"
@@ -21612,8 +21612,8 @@ msgid "Two offers, each in its own currency and pay period."
 msgstr "两份录用通知，各有自己的货币和薪酬周期。"
 
 #: src/features/auth/layout.tsx
-msgid "Two resumes made with Reactive Resume"
-msgstr "使用 Reactive Resume 制作的两份简历"
+msgid "Two resumes made with Career Resume"
+msgstr "使用 Career Resume 制作的两份简历"
 
 #: src/features/resume/editor/design/entries-group.tsx
 msgid "Two rows: company, then position"
@@ -22323,7 +22323,7 @@ msgstr "请在那里验证，然后重试。"
 msgid "Verify your email"
 msgstr "验证您的邮箱"
 
-#. Email preview text. appName: Reactive Resume
+#. Email preview text. appName: Career Resume
 #: src/features/auth/email-text.ts
 msgid "Verify your email for {appName}"
 msgstr "验证您用于 {appName} 的邮箱"
@@ -22508,7 +22508,7 @@ msgstr "无需 AI 的导入方式"
 msgid "WCAG 2.1 AA"
 msgstr "WCAG 2.1 AA"
 
-#. Password reset email. appName: Reactive Resume
+#. Password reset email. appName: Career Resume
 #: src/features/auth/email-text.ts
 msgid "We received a request to reset your {appName} password."
 msgstr "我们收到了重置您 {appName} 密码的请求。"
@@ -23368,12 +23368,12 @@ msgid "Yes. Every job you track gets its own workspace: check your fit against t
 msgstr "可以。您追踪的每个职位都有自己的工作区：对照职位公告检查匹配度，用写过一次的故事起草回答，在面试前获取简短计划，大声练习并获得反馈，事后进行复盘。收到录用通知时，可以并排比较。辅导使用您自己的 AI 密钥；比较功能则不需要。"
 
 #: src/features/homepage/faq.tsx
-msgid "Yes. Import a PDF, a LinkedIn data export, a JSON Resume file or a Reactive Resume export, then pick up where it left off. With an AI provider set up, Word documents work too."
-msgstr "是的。导入 PDF、LinkedIn 数据导出、JSON Resume 文件或 Reactive Resume 导出，然后从中断处继续。设置 AI 提供商后，Word 文档也可以工作。"
+msgid "Yes. Import a PDF, a LinkedIn data export, a JSON Resume file or a Career Resume export, then pick up where it left off. With an AI provider set up, Word documents work too."
+msgstr "是的。导入 PDF、LinkedIn 数据导出、JSON Resume 文件或 Career Resume 导出，然后从中断处继续。设置 AI 提供商后，Word 文档也可以工作。"
 
 #: src/features/homepage/faq.tsx
-msgid "Yes. Reactive Resume is open source under the MIT License and ships as a Docker image, so it runs on your own server with your own database and storage."
-msgstr "是的。 Reactive Resume 在 MIT License 下开源，并作为 Docker 映像提供，因此它可以在您自己的服务器上运行，并具有您自己的数据库和存储。"
+msgid "Yes. Career Resume is open source under the MIT License and ships as a Docker image, so it runs on your own server with your own database and storage."
+msgstr "是的。 Career Resume 在 MIT License 下开源，并作为 Docker 映像提供，因此它可以在您自己的服务器上运行，并具有您自己的数据库和存储。"
 
 #: src/features/career/coach-thread.tsx
 msgid "Yesterday"

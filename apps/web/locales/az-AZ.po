@@ -1824,8 +1824,8 @@ msgid "{stage} · not applied yet"
 msgstr "{stage} · hələ müraciət edilməyib"
 
 #: src/features/homepage/header.tsx
-msgid "{stars, plural, one {Star Reactive Resume on GitHub, # star} other {Star Reactive Resume on GitHub, # stars}}"
-msgstr "{stars, plural, one {GitHub‑da Reactive Resume-a ulduz verin, # ulduz} other {GitHub‑da Reactive Resume-a ulduz verin, # ulduz}}"
+msgid "{stars, plural, one {Star Career Resume on GitHub, # star} other {Star Career Resume on GitHub, # stars}}"
+msgstr "{stars, plural, one {GitHub‑da Career Resume-a ulduz verin, # ulduz} other {GitHub‑da Career Resume-a ulduz verin, # ulduz}}"
 
 #: src/features/documents/page-navigation.tsx
 msgid "{start}–{end} of {total}"
@@ -2129,8 +2129,8 @@ msgid "A accepts and R rejects the focused edit. ↑ and ↓ move between edits.
 msgstr "Fokuslanmış redaktəni A qəbul edir, R isə rədd edir. ↑ və ↓ redaktələr arasında hərəkət edin."
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
-msgid "A backup of this letter. Imports back into Reactive Resume as a letter."
-msgstr "Bu məktubun ehtiyat nüsxəsi. Reactive Resume-yə məktub kimi yenidən idxal edir."
+msgid "A backup of this letter. Imports back into Career Resume as a letter."
+msgstr "Bu məktubun ehtiyat nüsxəsi. Career Resume-yə məktub kimi yenidən idxal edir."
 
 #: src/routes/builder/$resumeId/-components/design-panel.tsx
 msgid "A bullet"
@@ -2145,8 +2145,8 @@ msgid "A comfortable length, and it fits on one page."
 msgstr "Rahat uzunluqdur və bir səhifəyə uyğundur."
 
 #: src/features/resume/share/download-tab.tsx
-msgid "A complete backup. Imports back into Reactive Resume."
-msgstr "Tam ehtiyat nüsxə. Reactive Resume-a geri idxal olunur."
+msgid "A complete backup. Imports back into Career Resume."
+msgstr "Tam ehtiyat nüsxə. Career Resume-a geri idxal olunur."
 
 #: src/features/career/workspace/practise.tsx
 msgid "A connection bills speech separately and may use tokens on your account. Your browser's speech is free, but its maker may process the audio. The server keeps transcripts, never recordings."
@@ -2458,8 +2458,8 @@ msgid "About 90 seconds when spoken"
 msgstr "Səsli deyiləndə təxminən 90 saniyə"
 
 #: src/features/settings/root.tsx
-msgid "About Reactive Resume"
-msgstr "Reactive Resume haqqında"
+msgid "About Career Resume"
+msgstr "Career Resume haqqında"
 
 #: src/features/applications/components/application-detail-sheet.tsx
 msgid "About the job"
@@ -3653,7 +3653,7 @@ msgstr "Təsdiqlə və paket yarat"
 msgid "Approve change"
 msgstr "Dəyişikliyi təsdiqlə"
 
-#. Email preview text. appName: Reactive Resume
+#. Email preview text. appName: Career Resume
 #: src/features/auth/email-text.ts
 msgid "Approve changing your {appName} email address"
 msgstr "{appName} e-poçt ünvanınızın dəyişdirilməsini təsdiqləyin"
@@ -5503,17 +5503,17 @@ msgstr "Şifrəni təsdiqləyin"
 msgid "Confirm the time, link and who you'll meet. Glance at the resume and letter you sent."
 msgstr "Vaxtı, linki və kimlərlə görüşəcəyinizi təsdiqləyin. Göndərdiyiniz CV və məktuba göz gəzdirin."
 
-#. Email sent to a new address to finish an email change. appName: Reactive Resume
+#. Email sent to a new address to finish an email change. appName: Career Resume
 #: src/features/auth/email-text.ts
 msgid "Confirm this address to finish changing your {appName} email. The link works for 1 hour."
 msgstr "{appName} e-poçtunuzun dəyişməsini başa çatdırmaq üçün bu ünvanı təsdiqləyin. Keçid 1 saat işləyir."
 
-#. Verification email. appName: Reactive Resume
+#. Verification email. appName: Career Resume
 #: src/features/auth/email-text.ts
 msgid "Confirm this is your email address for {appName}. The link works for 1 hour."
 msgstr "Bunun {appName} üçün e-poçt ünvanınız olduğunu təsdiqləyin. Keçid 1 saat işləyir."
 
-#. Email preview text. appName: Reactive Resume
+#. Email preview text. appName: Career Resume
 #: src/features/auth/email-text.ts
 msgid "Confirm your new {appName} email address"
 msgstr "Yeni {appName} e-poçt ünvanınızı təsdiqləyin"
@@ -6325,8 +6325,8 @@ msgid "Couldn't propose these edits: {0}"
 msgstr "Bu redaktələri təklif etmək mümkün olmadı: {0}"
 
 #: src/libs/error-message.ts
-msgid "Couldn't reach Reactive Resume. Check your internet connection, then try again."
-msgstr "Reactive Resume-a qoşulmaq mümkün olmadı. İnternet bağlantınızı yoxlayın, sonra yenidən cəhd edin."
+msgid "Couldn't reach Career Resume. Check your internet connection, then try again."
+msgstr "Career Resume-a qoşulmaq mümkün olmadı. İnternet bağlantınızı yoxlayın, sonra yenidən cəhd edin."
 
 #: src/features/documents/import/use-resume-import.ts
 msgid "Couldn't reach the AI provider. Try again in a moment."
@@ -8123,8 +8123,8 @@ msgid "Edit interview…"
 msgstr "Müsahibəni redaktə edin..."
 
 #: src/features/ats-checker/checker.tsx
-msgid "Edit it in Reactive Resume"
-msgstr "Reactive Resume-da redaktə edin"
+msgid "Edit it in Career Resume"
+msgstr "Career Resume-da redaktə edin"
 
 #: src/components/input/chip-input.tsx
 msgid "Edit keyword"
@@ -8612,8 +8612,8 @@ msgid "Exactly the minimum"
 msgstr "Tam minimum qədər"
 
 #: src/features/homepage/sections.tsx
-msgid "Exchange resume feedback, ask questions, and help shape Reactive Resume with the community."
-msgstr "CV-lər barədə rəy mübadiləsi edin, suallar verin və icma ilə birlikdə Reactive Resume-u formalaşdırmağa kömək edin."
+msgid "Exchange resume feedback, ask questions, and help shape Career Resume with the community."
+msgstr "CV-lər barədə rəy mübadiləsi edin, suallar verin və icma ilə birlikdə Career Resume-u formalaşdırmağa kömək edin."
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -9213,8 +9213,8 @@ msgid "For portals and recruiters that ask for Word. Simpler layout."
 msgstr "Word tələb edən portallar və işə götürənlər üçün. Daha sadə maket."
 
 #: src/features/auth/email-text.ts
-msgid "For security, only use links from emails sent by Reactive Resume."
-msgstr "Təhlükəsizlik üçün yalnız Reactive Resume-nin göndərdiyi e-poçtlardakı keçidlərdən istifadə edin."
+msgid "For security, only use links from emails sent by Career Resume."
+msgstr "Təhlükəsizlik üçün yalnız Career Resume-nin göndərdiyi e-poçtlardakı keçidlərdən istifadə edin."
 
 #: src/features/career/workspace/debrief.tsx
 msgid "For the next round:"
@@ -9291,12 +9291,12 @@ msgid "Found for “{0}” · posting checked {1}"
 msgstr "“{0}” üzrə tapıldı · iş elanı yoxlanıldı: {1}"
 
 #: src/libs/orpc/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and the sites being read."
-msgstr "Tapılan iş elanı keçidlərini Reactive Resume və oxunan saytlar oxuyur."
+msgid "Found posting links are read by Career Resume and the sites being read."
+msgstr "Tapılan iş elanı keçidlərini Career Resume və oxunan saytlar oxuyur."
 
 #: src/libs/orpc/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and, when needed, {reader} and the sites being read. The reader may charge."
-msgstr "Tapılan iş elanı keçidlərini Reactive Resume və lazım olduqda {reader} və oxunan saytlar oxuyur. Oxuyucu ödəniş tələb edə bilər."
+msgid "Found posting links are read by Career Resume and, when needed, {reader} and the sites being read. The reader may charge."
+msgstr "Tapılan iş elanı keçidlərini Career Resume və lazım olduqda {reader} və oxunan saytlar oxuyur. Oxuyucu ödəniş tələb edə bilər."
 
 #: src/features/applications/components/add-application-dialog.tsx
 msgid "Found the role and company on the page. Review the details before saving."
@@ -9575,8 +9575,8 @@ msgstr "İdarə panelinə keç"
 
 #: src/features/feedback/review-page.tsx
 #: src/features/resume/share/web-page-text.ts
-msgid "Go to Reactive Resume"
-msgstr "Reactive Resume səhifəsinə keçin"
+msgid "Go to Career Resume"
+msgstr "Career Resume səhifəsinə keçin"
 
 #: src/components/layout/error-screen.tsx
 #: src/components/layout/not-found-screen.tsx
@@ -9591,8 +9591,8 @@ msgstr "Dərc etdikdə {0} ünvanında yayımlanır."
 
 #: src/features/resume/share/download-menu.tsx
 #: src/features/resume/share/download-tab.tsx
-msgid "Good luck out there. Reactive Resume stays free because people chip in."
-msgstr "Orada uğurlar. Reactive Resume pulsuz qalır, çünki insanlar daxil olur."
+msgid "Good luck out there. Career Resume stays free because people chip in."
+msgstr "Orada uğurlar. Career Resume pulsuz qalır, çünki insanlar daxil olur."
 
 #. Authentication provider display name in account settings
 #. Brand name label for Google social sign-in button
@@ -10438,8 +10438,8 @@ msgid "Is equity part of the offer?"
 msgstr "Pay təklifin bir hissəsidirmi?"
 
 #: src/features/homepage/faq.tsx
-msgid "Is Reactive Resume really free?"
-msgstr "Reactive Resume həqiqətən pulsuzdur?"
+msgid "Is Career Resume really free?"
+msgstr "Career Resume həqiqətən pulsuzdur?"
 
 #: src/features/career/offers.tsx
 msgid "Is there a bonus, and what does it depend on?"
@@ -11414,12 +11414,12 @@ msgid "Link a fact to practice this story"
 msgstr "Bu hekayəni məşq etmək üçün bir faktı əlaqələndirin"
 
 #: src/features/applications/components/application-form-sheet.tsx
-msgid "Link a Reactive Resume (recommended)"
-msgstr "Reactive Resume əlaqələndirin (tövsiyə olunur)"
+msgid "Link a Career Resume (recommended)"
+msgstr "Career Resume əlaqələndirin (tövsiyə olunur)"
 
 #: src/features/applications/components/application-form-sheet.tsx
-msgid "Link a Reactive Resume to use a fit check against each requirement and tailoring."
-msgstr "Hər bir tələblə uyğunluq yoxlaması və uyğunlaşdırma üçün Reactive Resume CV-si əlaqələndirin."
+msgid "Link a Career Resume to use a fit check against each requirement and tailoring."
+msgstr "Hər bir tələblə uyğunluq yoxlaması və uyğunlaşdırma üçün Career Resume CV-si əlaqələndirin."
 
 #: src/features/resume/editor/write/basics-card.tsx
 #: src/features/resume/editor/write/rich-text-editor-field.tsx
@@ -11811,12 +11811,12 @@ msgid "Made {0} of {1} public. Letters have no public link, and locked documents
 msgstr "{1} sənəddən {0} ictimai edildi. Məktubların ictimai keçidi yoxdur, kilidli sənədlər olduğu kimi qalır."
 
 #: src/features/resume/share/web-page-text.ts
-msgid "Made with Reactive Resume"
-msgstr "Reactive Resume ilə hazırlanıb"
+msgid "Made with Career Resume"
+msgstr "Career Resume ilə hazırlanıb"
 
 #: src/features/resume/share/web-page-text.ts
-msgid "Made with Reactive Resume, free and open source"
-msgstr "Reactive Resume ilə hazırlanmış, pulsuz və açıq mənbə"
+msgid "Made with Career Resume, free and open source"
+msgstr "Career Resume ilə hazırlanmış, pulsuz və açıq mənbə"
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -13285,7 +13285,7 @@ msgstr "İş təcrübəsi bölməsi tapılmadı."
 msgid "No. {number} · {name}"
 msgstr "Nömrə {number} · {name}"
 
-#. Receipt line amount for something Reactive Resume doesn't have, e.g. ads.
+#. Receipt line amount for something Career Resume doesn't have, e.g. ads.
 #: src/features/assistant/tool-approvals.tsx
 #: src/features/homepage/sections.tsx
 msgid "none"
@@ -14745,8 +14745,8 @@ msgid "PDF, JSON and LinkedIn files import on this device without it."
 msgstr "PDF, JSON və LinkedIn faylları onsuz bu cihazda idxal olunur."
 
 #: src/features/homepage/faq.tsx
-msgid "PDF, Word (DOCX), Markdown and JSON. The JSON export imports back into any Reactive Resume, including one you host yourself, so your data is never locked in."
-msgstr "PDF, Word (DOCX), Markdown və JSON. JSON ixracı istənilən Reactive Resume-ya, o cümlədən özünüz qəbul etdiyinizə yenidən idxal edir, beləliklə, məlumatlarınız heç vaxt kilidlənmir."
+msgid "PDF, Word (DOCX), Markdown and JSON. The JSON export imports back into any Career Resume, including one you host yourself, so your data is never locked in."
+msgstr "PDF, Word (DOCX), Markdown və JSON. JSON ixracı istənilən Career Resume-ya, o cümlədən özünüz qəbul etdiyinizə yenidən idxal edir, beləliklə, məlumatlarınız heç vaxt kilidlənmir."
 
 #: src/features/documents/documents-page.tsx
 #: src/features/documents/import/import-page.tsx
@@ -15682,16 +15682,16 @@ msgstr "Re: Baş məhsul dizayneri"
 
 #: src/features/settings/root.tsx
 #: src/routes/dashboard/settings/route.tsx
-msgid "Reactive Resume {__APP_VERSION__} · MIT"
-msgstr "Reactive Resume {__APP_VERSION__} · MIT"
+msgid "Career Resume {__APP_VERSION__} · MIT"
+msgstr "Career Resume {__APP_VERSION__} · MIT"
 
 #: src/features/homepage/sections.tsx
-msgid "Reactive Resume is open source under the MIT License. Amruth Pillai and a community of contributors keep it running, and donations pay for hosting and development. There’s no paid tier."
-msgstr "Reactive Resume MIT Lisenziyası ilə açıq mənbəlidir. Amruth Pillai və töhfəçilər icması onu işlək saxlayır, ianələr isə hostinq və inkişafı maliyyələşdirir. Ödənişli plan yoxdur."
+msgid "Career Resume is open source under the MIT License. Amruth Pillai and a community of contributors keep it running, and donations pay for hosting and development. There’s no paid tier."
+msgstr "Career Resume MIT Lisenziyası ilə açıq mənbəlidir. Amruth Pillai və töhfəçilər icması onu işlək saxlayır, ianələr isə hostinq və inkişafı maliyyələşdirir. Ödənişli plan yoxdur."
 
 #: src/features/settings/preferences.tsx
-msgid "Reactive Resume is translated by volunteers."
-msgstr "Reactive Resume könüllülər tərəfindən tərcümə olunur."
+msgid "Career Resume is translated by volunteers."
+msgstr "Career Resume könüllülər tərəfindən tərcümə olunur."
 
 #: src/features/applications/components/add-application-dialog.tsx
 #: src/features/applications/components/application-detail-sheet.tsx
@@ -16620,7 +16620,7 @@ msgstr "Parolu sıfırla"
 msgid "Reset width"
 msgstr "Genişliyi sıfırla"
 
-#. Email preview text. appName: Reactive Resume
+#. Email preview text. appName: Career Resume
 #: src/features/auth/email-text.ts
 msgid "Reset your {appName} password"
 msgstr "{appName} parolunuzu sıfırlayın"
@@ -18466,8 +18466,8 @@ msgid "Show"
 msgstr "Göstər"
 
 #: src/features/resume/share/share-panel.tsx
-msgid "Show “Made with Reactive Resume”"
-msgstr "“Reactive Resume ilə hazırlanmış” yazısını göstər"
+msgid "Show “Made with Career Resume”"
+msgstr "“Career Resume ilə hazırlanmış” yazısını göstər"
 
 #. placeholder {0}: i18n.number(Math.min(remaining, COLUMN_PAGE_SIZE))
 #: src/features/applications/components/board.tsx
@@ -18957,7 +18957,7 @@ msgstr "Bəzi mətn döndərilib."
 msgid "Some uploaded files were skipped. Check upload-manifest.json in the archive."
 msgstr "Bəzi yüklənmiş fayllar buraxıldı. Arxivdəki upload-manifest.json faylını yoxlayın."
 
-#. Email change approval. appName: Reactive Resume; previousEmail and newEmail are email addresses
+#. Email change approval. appName: Career Resume; previousEmail and newEmail are email addresses
 #: src/features/auth/email-text.ts
 msgid "Someone asked to change your {appName} email from {previousEmail} to {newEmail}."
 msgstr "Biri {appName} e-poçtunuzu {previousEmail} ünvanından {newEmail} ünvanına dəyişməyi xahiş edib."
@@ -19151,8 +19151,8 @@ msgid "Standard section headings"
 msgstr "Standart bölmə başlıqları"
 
 #: src/features/homepage/header.tsx
-msgid "Star Reactive Resume on GitHub"
-msgstr "GitHub üzərində Reactive Resume ulduzu"
+msgid "Star Career Resume on GitHub"
+msgstr "GitHub üzərində Career Resume ulduzu"
 
 #: src/features/homepage/sections.tsx
 msgid "Stars on GitHub"
@@ -20813,8 +20813,8 @@ msgid "This file isn't a readable image. Choose a PNG, JPEG, WebP or GIF photo."
 msgstr "Bu fayl oxunaqlı şəkil deyil. PNG, JPEG, WebP və ya GIF şəkli seçin."
 
 #: src/features/documents/import/use-resume-import.ts
-msgid "This file type can't be imported. Use a PDF, Word, Reactive Resume or JSON Resume file, or a LinkedIn export (.zip)."
-msgstr "Bu fayl növü idxal edilə bilməz. PDF, Word, Reactive Resume və ya JSON Resume faylını və ya LinkedIn ixracını (.zip) istifadə edin."
+msgid "This file type can't be imported. Use a PDF, Word, Career Resume or JSON Resume file, or a LinkedIn export (.zip)."
+msgstr "Bu fayl növü idxal edilə bilməz. PDF, Word, Career Resume və ya JSON Resume faylını və ya LinkedIn ixracını (.zip) istifadə edin."
 
 #: src/features/ats-checker/messages.ts
 msgid "This file uses a lot of different fonts."
@@ -20845,8 +20845,8 @@ msgid "This is not a common resume page size."
 msgstr "Bu adi bir CV səhifə ölçüsü deyil."
 
 #: src/features/documents/import/use-resume-import.ts
-msgid "This JSON isn't a Reactive Resume or JSON Resume file."
-msgstr "Bu JSON Reactive Resume və ya JSON Resume faylı deyil."
+msgid "This JSON isn't a Career Resume or JSON Resume file."
+msgstr "Bu JSON Career Resume və ya JSON Resume faylı deyil."
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "This letter and “{resumeName}” as two PDFs, named to match."
@@ -21344,8 +21344,8 @@ msgid "Track a job you're applying to and link the resume you sent."
 msgstr "Müraciət etdiyiniz işi izləyin və göndərdiyiniz CV-ni əlaqələndirin."
 
 #: src/features/applications/components/insights-view.tsx
-msgid "Tracked using Reactive Resume"
-msgstr "Reactive Resume ilə izlənilib"
+msgid "Tracked using Career Resume"
+msgstr "Career Resume ilə izlənilib"
 
 #: src/features/homepage/sections.tsx
 msgid "Tracking"
@@ -21612,8 +21612,8 @@ msgid "Two offers, each in its own currency and pay period."
 msgstr "İki təklif, hər biri öz valyutası və ödəniş dövrü ilə."
 
 #: src/features/auth/layout.tsx
-msgid "Two resumes made with Reactive Resume"
-msgstr "Reactive Resume ilə hazırlanmış iki CV"
+msgid "Two resumes made with Career Resume"
+msgstr "Career Resume ilə hazırlanmış iki CV"
 
 #: src/features/resume/editor/design/entries-group.tsx
 msgid "Two rows: company, then position"
@@ -22323,7 +22323,7 @@ msgstr "Orada təsdiqləyin, sonra yenidən cəhd edin."
 msgid "Verify your email"
 msgstr "E-poçtunuzu təsdiqləyin"
 
-#. Email preview text. appName: Reactive Resume
+#. Email preview text. appName: Career Resume
 #: src/features/auth/email-text.ts
 msgid "Verify your email for {appName}"
 msgstr "{appName} üçün e-poçtunuzu təsdiqləyin"
@@ -22508,7 +22508,7 @@ msgstr "AI olmadan yollar"
 msgid "WCAG 2.1 AA"
 msgstr "WCAG 2.1 AA"
 
-#. Password reset email. appName: Reactive Resume
+#. Password reset email. appName: Career Resume
 #: src/features/auth/email-text.ts
 msgid "We received a request to reset your {appName} password."
 msgstr "{appName} parolunuzu sıfırlama sorğusu aldıq."
@@ -23368,12 +23368,12 @@ msgid "Yes. Every job you track gets its own workspace: check your fit against t
 msgstr "Bəli. İzlədiyiniz hər iş öz iş sahəsini alır: iş elanına uyğunluğunuzu yoxlayın, bir dəfə yazdığınız hekayələrdən cavab qaralamaları hazırlayın, müsahibədən əvvəl qısa plan alın, rəylə səsli məşq edin və sonra təhlil aparın. Təkliflər gələndə onları yan-yana müqayisə edin. Kouçinq sizin öz AI açarınızdan istifadə edir; müqayisə üçün açar lazım deyil."
 
 #: src/features/homepage/faq.tsx
-msgid "Yes. Import a PDF, a LinkedIn data export, a JSON Resume file or a Reactive Resume export, then pick up where it left off. With an AI provider set up, Word documents work too."
-msgstr "Bəli. PDF, LinkedIn məlumat ixracı, JSON Resume faylı və ya Reactive Resume ixracını idxal edin, sonra qaldığı yerdən davam edin. Süni intellekt təminatçısının qurulması ilə Word sənədləri də işləyir."
+msgid "Yes. Import a PDF, a LinkedIn data export, a JSON Resume file or a Career Resume export, then pick up where it left off. With an AI provider set up, Word documents work too."
+msgstr "Bəli. PDF, LinkedIn məlumat ixracı, JSON Resume faylı və ya Career Resume ixracını idxal edin, sonra qaldığı yerdən davam edin. Süni intellekt təminatçısının qurulması ilə Word sənədləri də işləyir."
 
 #: src/features/homepage/faq.tsx
-msgid "Yes. Reactive Resume is open source under the MIT License and ships as a Docker image, so it runs on your own server with your own database and storage."
-msgstr "Bəli. Reactive Resume MIT License altında açıq mənbədir və Docker şəkli kimi göndərilir, ona görə də öz verilənlər bazanız və yaddaşınızla öz serverinizdə işləyir."
+msgid "Yes. Career Resume is open source under the MIT License and ships as a Docker image, so it runs on your own server with your own database and storage."
+msgstr "Bəli. Career Resume MIT License altında açıq mənbədir və Docker şəkli kimi göndərilir, ona görə də öz verilənlər bazanız və yaddaşınızla öz serverinizdə işləyir."
 
 #: src/features/career/coach-thread.tsx
 msgid "Yesterday"
